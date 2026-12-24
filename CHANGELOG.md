@@ -5,7 +5,7 @@
 该格式基于 [Keep a Changelog](https://keepachangelog.com),
 本项目遵循 [语义化版本控制](https://semver.org/spec/v2.0.0.html)。
 
-## [v1.2.0] - 2026-12-03
+## [v1.2.0] - 2026-12-24
 
 ### ✅ Feat
 
@@ -15,6 +15,10 @@
 ### ⚡️ Perf
 
 - json 升级到 v2
+
+### 📦 Build
+
+- 依赖升级
 
 ## [v1.1.1] - 2026-09-22
 
